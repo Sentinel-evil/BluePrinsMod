@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:planks",
+    "minecraft:stick",
+    "minecraft:crafting_table",
+    "blueprintscustomscripted:drafting_table",
+    "blueprintscustomscripted:drafting_pedestal"
+  ]
+}

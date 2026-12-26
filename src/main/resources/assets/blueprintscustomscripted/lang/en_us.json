@@ -1,0 +1,12 @@
+{
+  "itemGroup.blueprintscustomscripted": "Industrial Blueprints & Perks",
+  "block.blueprintscustomscripted.drafting_table": "5x5 Industrial Drafting Table",
+  "block.blueprintscustomscripted.drafting_pedestal": "Industrial Drafting Pedestal",
+  "item.blueprintscustomscripted.blueprint": "Blueprint",
+  "item.blueprintscustomscripted.sketch": "One-Use Sketch",
+  "item.blueprintscustomscripted.ruined_sketch": "Ruined Sketch",
+  "item.blueprintscustomscripted.blueprint_scrap": "Blueprint Scrap",
+  "item.blueprintscustomscripted.engineer_badge": "Engineer's Specialization Badge",
+  "key.blueprintscustomscripted.skill_tree": "Open Blueprint Skill Tree",
+  "key.categories.blueprintscustomscripted": "Blueprints Mod"
+}
